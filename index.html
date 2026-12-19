@@ -1,34 +1,45 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Learning Robot</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Learning Adventure</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <!-- Animated space background -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="stars stars-back"></div>
+    <div class="stars stars-front"></div>
+    <div class="planet planet-one"></div>
+    <div class="planet planet-two"></div>
+    <div class="planet planet-three"></div>
+    <div class="shooting-star"></div>
+    <div class="spaceship ship-one"><span></span></div>
+    <div class="spaceship ship-two"><span></span></div>
+    <div class="satellite">✦</div>
+    <div class="astronaut">🧑‍🚀</div>
+  </div>
 
-    <div class="container">
-        <div class="robot">🤖</div>
+  <main class="container">
+    <div class="robot" aria-label="Friendly robot">🤖</div>
+    <p class="eyebrow">MISSION CONTROL • LEARNING GALAXY</p>
+    <h1>Hello, Little Space Explorer!</h1>
+    <p class="intro">I'm your learning buddy. Put on your space helmet and let's explore, play and learn!</p>
 
-        <h1>Hello Little Learner!</h1>
+    <section class="welcome-panel">
+      <h2>🚀 Which planet shall we visit today?</h2>
+      <div class="subjects">
+        <button class="subject-btn maths" onclick="showMathGames()">🔢 Maths Mission</button>
+        <button class="subject-btn english" onclick="chooseSubject('English')">🔤 English Planet</button>
+        <button class="subject-btn kannada" onclick="chooseSubject('Kannada')">ಅ ಕನ್ನಡ Galaxy</button>
+      </div>
+    </section>
 
-        <p>I'm your learning buddy. Let's play and learn together!</p>
+    <section id="game-section" aria-live="polite"></section>
+    <p id="message">Choose a mission to begin your adventure!</p>
+  </main>
 
-        <h2>What would you like to learn today?</h2>
-
-        <div class="subjects">
-            <button onclick="showMathGames()">🔢 Maths</button>
-            <button onclick="chooseSubject('English')">🔤 English</button>
-            <button onclick="chooseSubject('Kannada')">ಅ ಕನ್ನಡ</button>
-        </div>
-
-        <div id="game-section"></div>
-<p id="message">Choose your favourite subject!</p>
-    </div>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
