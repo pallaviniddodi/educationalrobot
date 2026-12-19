@@ -17,7 +17,7 @@ function showMathGames() {
       <p>Choose a space game and collect your star points!</p>
       <div class="subjects game-menu">
         <button onclick="startGame('addition')">🍎 Fruit Planet<br><small>Addition</small></button>
-        <button onclick="startGame('subtraction')">🛸 Asteroid Catcher<br><small>Subtraction</small></button>
+        <button onclick="startGame('subtractionn')">🛸 Asteroid Catcher pro<br><small>Subtraction</small></button>
         <button onclick="startGame('counting')">⭐ Star Counter<br><small>Counting</small></button>
         <button onclick="startGame('shapes')">🪐 Shape Explorer<br><small>Shapes</small></button>
       </div>
