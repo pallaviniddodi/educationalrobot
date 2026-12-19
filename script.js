@@ -12,7 +12,7 @@ function showMathGames() {
 
         <div class="subjects">
             <button onclick="startGame('addition')">
-                🍎 Fruit Basket
+                🍎 Fruit Basket (special)
             </button>
 
             <button onclick="startGame('subtraction')">
