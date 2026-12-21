@@ -6,8 +6,7 @@
   <title>Space Learning Adventure</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <!-- Animated space background -->
+<body data-scene="home">
   <div class="space-bg" aria-hidden="true">
     <div class="stars stars-back"></div>
     <div class="stars stars-front"></div>
@@ -22,7 +21,16 @@
   </div>
 
   <main class="container">
-    <div class="robot" aria-label="Friendly robot">🤖</div>
+    <div class="robot" id="buddy" data-mood="happy" aria-label="Friendly robot learning buddy">
+      <div class="robot-antenna"></div>
+      <div class="robot-head">
+        <span class="robot-ear left"></span><span class="robot-ear right"></span>
+        <div class="robot-face">
+          <i class="eye"></i><i class="eye"></i><span class="mouth"></span>
+        </div>
+      </div>
+      <div class="robot-body"><span class="robot-heart">★</span></div>
+    </div>
     <p class="eyebrow">MISSION CONTROL • LEARNING GALAXY</p>
     <h1>Hello, Little Space Explorer!</h1>
     <p class="intro">I'm your learning buddy. Put on your space helmet and let's explore, play and learn!</p>
@@ -36,10 +44,25 @@
       </div>
     </section>
 
+    <section class="score-dashboard" aria-live="polite">
+      <div class="score-heading">
+        <div>
+          <p class="mission-tag">YOUR LEARNING JOURNEY</p>
+          <h2>⭐ Star Scoreboard</h2>
+        </div>
+        <div class="total-score"><strong id="total-score">0</strong><span>/ 40 stars</span></div>
+      </div>
+      <div class="score-grid">
+        <div class="score-tile"><span>🍎 Addition</span><strong id="score-addition">0 / 10</strong></div>
+        <div class="score-tile"><span>🛸 Subtraction</span><strong id="score-subtraction">0 / 10</strong></div>
+        <div class="score-tile"><span>⭐ Counting</span><strong id="score-counting">0 / 10</strong></div>
+        <div class="score-tile"><span>🔷 Shapes</span><strong id="score-shapes">0 / 10</strong></div>
+      </div>
+    </section>
+
     <section id="game-section" aria-live="polite"></section>
     <p id="message">Choose a mission to begin your adventure!</p>
   </main>
-
   <script src="script.js"></script>
 </body>
 </html>
